@@ -1,9 +1,0 @@
-- compléter le schéma fonctionnel et schéma structurel (précision dans le schéma + les références dans l'inventaire)
-- faire tableau récapitulatif pour les mesures effectuées 
-- estimation de l'autonomie
-- faire un protocole des mesures 
-- partie V2 (compléter le premier jalon)
-- épuration du code 
-- exigence de l'équilibre statique (pv récep)
-- protocole pour atteindre l'exigence 2
-- faire le compte GitHub
