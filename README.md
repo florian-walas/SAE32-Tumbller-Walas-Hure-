@@ -1,1 +1,13 @@
-<img width="544" height="202" alt="image" src="https://github.com/user-attachments/assets/f450b7f0-0063-474c-b710-9248f483b649" />
+# SAÉ 3.2 — Robot auto-équilibré ELEGOO Tumbller
+
+**Groupe B3 :** Florian WALAS et Robin HURE — BUT2 GEII
+
+Voici la suite du projet et plus particulièrement continuité et finition du jalon après le premier rendu.
+
+## Contenu du dépôt
+
+**Documents :**
+- Procès-verbal d'essai des fonctions d'origine 
+- Protocole et résultats de mesures
+- Schéma structurel
+
