@@ -2,7 +2,7 @@
 
 **Groupe B3 :** Florian WALAS et Robin HURE — BUT2 GEII
 
-Voici la suite du projet et plus particulièrement continuité et finition du jalon après le premier rendu.
+Voici la suite du projet et plus particulièrement la continuité et finition du jalon après le premier rendu.
 
 ## Contenu du dépôt
 
